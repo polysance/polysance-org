@@ -1,0 +1,19 @@
+# Polysance
+
+> Polysance is a Wyoming nonprofit corporation recognized as a 501(c)(3) organization. It supports education and knowledge sharing in electronic computing.
+
+Polysance explores programming and Forth, integrated circuit design, and machine intelligence as a cybernetic concept. Its approach draws on the first-principles methods of Charles H. Moore and his colleagues.
+
+Polysance was created on March 1, 2019. Its federal EIN is 83-4404218 and its Wyoming filing ID is 2019-000844083. The organization accepts tax-deductible donations to support its educational mission.
+
+## Site
+
+- [Home and mission](https://polysance.org/): The organization's mission, approach, and areas of focus.
+- [Support](https://polysance.org/#support): Information on supporting the educational mission.
+- [GitHub](https://github.com/polysance): Polysance repositories.
+
+## Founding documents
+
+- [501(c)(3) status letter](https://polysance.org/pdfs/501c3-Status-Letter.pdf)
+- [Articles of incorporation](https://polysance.org/pdfs/Polysance-Articles.pdf)
+- [Bylaws](https://polysance.org/pdfs/Polysance-Bylaws.pdf)
