@@ -22,13 +22,13 @@ a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); padding-block: 4rem 6rem; border-top: 1px solid #33434a; }
 .about-copy { color: #c7d4d1; font-size: 1.05rem; }
 .about-copy p:first-child { margin-top: 0; }
-.focus, .organization, .connect { border-top: 1px solid #33434a; padding-block: 4rem 5rem; }
-.focus h2, .connect h2 { max-width: 20ch; }
+.focus, .organization, .support, .connect { border-top: 1px solid #33434a; padding-block: 4rem 5rem; }
+.focus h2, .support h2, .connect h2 { max-width: 20ch; }
 .focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
 .focus-grid article { border-top: 2px solid #92d8c0; padding-top: 1rem; }
 .focus-grid h3 { font-size: 1.2rem; }
-.focus-grid p, .connect > p:not(.eyebrow) { color: #c7d4d1; }
-.connect > p:not(.eyebrow) { max-width: 40rem; }
+.focus-grid p, .support > p:not(.eyebrow), .connect > p:not(.eyebrow) { color: #c7d4d1; }
+.support > p:not(.eyebrow), .connect > p:not(.eyebrow) { max-width: 40rem; }
 footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid #33434a; padding-block: 1.5rem 2rem; color: #a9bbb8; font-size: .9rem; }
 @media (max-width: 700px) { .site-header, main, footer { width: min(100% - 2rem, 1200px); } .site-header { flex-wrap: wrap; padding-block: 1rem; } nav { gap: 1rem; } .hero, .about, .focus-grid { grid-template-columns: 1fr; } .hero { padding-block: 4rem; } .about { padding-block: 3rem 4rem; } footer { flex-direction: column; } }
 
@@ -40,3 +40,7 @@ footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1
 .organization dt { font-weight: 700; color: #eef4f3; }
 .organization dt::after { content: ":"; }
 .organization dd { margin: 0; }
+
+.bank-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.5rem 2rem; color: #c7d4d1; }
+.bank-details dt { color: #eef4f3; font-weight: 700; }
+.bank-details dd { margin: .25rem 0 0; overflow-wrap: anywhere; }

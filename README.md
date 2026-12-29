@@ -1,7 +1,9 @@
 # Polysance
 
-The main website for the Polysance effort is a static site in [`docs/`](docs/). It uses plain HTML and CSS and does not require Jekyll or a build step.
+Polysance is a Wyoming nonprofit recognized as a 501(c)(3) organization. It supports education and knowledge sharing in electronic computing, from programming and integrated circuit design to machine intelligence.
 
-To preview it locally, run `python3 -m http.server --directory docs 8000` and open <http://localhost:8000/>.
+Our approach draws on the methods of problem definition, analysis, and solution demonstrated by Charles H. Moore, including the Forth programming methodology and the silicon design tools and computers developed by Moore and his colleagues. It is cross-disciplinary and grounded in first principles.
 
-To publish on GitHub Pages, push the site files to GitHub, then in the repository's **Settings → Pages**, select **Deploy from a branch**, choose the branch to publish (for example, `main`) and select the `/docs` folder. Save the settings. GitHub will display the site URL when it is available. The `docs/.nojekyll` file tells GitHub Pages to serve the files without Jekyll. Oh, yeah.
+Polysance also explores machine intelligence as a cybernetic concept, along with its history and relationship to the design of intelligent machinery.
+
+Visit [polysance.org](https://polysance.org) to learn more.
