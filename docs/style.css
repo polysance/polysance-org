@@ -28,7 +28,7 @@ a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 .focus-grid article { border-top: 2px solid #92d8c0; padding-top: 1rem; }
 .focus-grid h3 { font-size: 1.2rem; }
 .focus-grid p, .support > p:not(.eyebrow), .connect > p:not(.eyebrow) { color: #c7d4d1; }
-.support > p:not(.eyebrow), .connect > p:not(.eyebrow) { max-width: 40rem; }
+.connect > p:not(.eyebrow) { max-width: 40rem; }
 footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid #33434a; padding-block: 1.5rem 2rem; color: #a9bbb8; font-size: .9rem; }
 @media (max-width: 700px) { .site-header, main, footer { width: min(100% - 2rem, 1200px); } .site-header { flex-wrap: wrap; padding-block: 1rem; } nav { gap: 1rem; } .hero, .about, .focus-grid { grid-template-columns: 1fr; } .hero { padding-block: 4rem; } .about { padding-block: 3rem 4rem; } footer { flex-direction: column; } }
 
