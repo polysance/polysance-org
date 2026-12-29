@@ -6,7 +6,7 @@ title: Polysance # the main title
 tagline: For bored, bright students
 description: >- # used by seo meta and the atom feed
   Teaching multicompute and the unbiased self-programming of machine intelligence.
-url: "https://polysance.github.io"
+url: "https://polysance.org"
 pageviews:
   provider: # now only supports 'goatcounter'
 theme_mode: dark
